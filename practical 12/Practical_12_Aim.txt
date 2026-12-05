@@ -1,0 +1,39 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 12
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Create a student profile webpage demonstrating element, class, ID, attribute,
+and combined selectors along with specificity, and inheritance.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A student profile page that demonstrates every kind of CSS selector together
+with specificity and inheritance.
+
+Concepts / elements used:
+  - Element, class (.skill), ID (#name) and attribute selectors
+    (a[href^="https"], a[target="_blank"])
+  - Combined selectors: ul.skills li, descendant (div p), child (div >
+    p.first) and grouping (p.bio, p.note)
+  - Specificity: ID (1-0-0) beats class (0-1-0) beats element (0-0-1)
+  - Inheritance: child elements inherit font and colour from the parent
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_12.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_12.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A student profile with name, roll number, bio and skills list, each styled by
+a different selector.

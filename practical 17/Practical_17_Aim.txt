@@ -1,0 +1,37 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 17
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Develop a website by applying CSS transforms, transitions, and keyframe
+animations to images, buttons, cards, and other interface elements.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A webpage with animated interface elements made only with CSS.
+
+Concepts / elements used:
+  - transform: rotate(), scale(), skewX(), translateY(), rotateY()
+  - transition for smooth hover effects
+  - @keyframes animations: bounce, spin, pulse and slide
+  - animation property (duration, timing function, iteration count)
+  - Cards, buttons, a bouncing ball, a loading spinner and a sliding banner
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_17.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_17.html and hover over the cards.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A slide-in banner, three cards that transform on hover, a bouncing ball, a
+spinner and a pulsing button.

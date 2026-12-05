@@ -1,0 +1,43 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 9
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Create a college/student portal webpage with a well-organized navigation menu,
+clearly structured content sections, buttons, forms, and feedback messages.
+Apply basic UI/UX principles to ensure that the interface is intuitive,
+consistent, and easy to navigate.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A college / student portal page that applies basic UI/UX principles:
+consistent colours and spacing, clear navigation, readable sections, clear
+labels and visible feedback.
+
+Concepts / elements used:
+  - Navigation menu built with <nav> and flexbox (Home, Courses, Feedback)
+  - Clearly separated <section> blocks: Welcome, My Courses, Feedback
+  - Buttons with hover effect
+  - Feedback form (e-mail and message) with <label>s
+  - JavaScript shows a success message ('Thank you! Your feedback has been
+    submitted.') after submitting
+  - Consistent colour scheme and box-sizing
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_9.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_9.html, fill the feedback form and click Send Feedback.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A portal with a red navigation bar, cards for each section and a green
+confirmation message after sending feedback.

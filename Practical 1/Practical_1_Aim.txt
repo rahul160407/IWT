@@ -1,0 +1,49 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 1
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Explain Client–Server Architecture and observe HTTP Requests and Responses
+using Browser Developer Tools.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+The page is served by a local web server (the SERVER) and opened in the
+browser (the CLIENT). When the page loads, the browser sends HTTP GET requests
+for the HTML document, style.css, logo.png and script.js. On clicking the
+button, script.js uses fetch() to request data.json and shows the server's
+reply on the page. The requests and responses were observed in the browser
+Developer Tools (F12 > Network tab): request URL, request method (GET), status
+code (200 OK), request headers and response headers.
+
+Concepts / elements used:
+  - Client-server model: request -> processing -> response
+  - HTTP methods and status codes (200 OK)
+  - Browser Developer Tools - Network tab, Headers panel
+  - Local server started with: python -m http.server 8000
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_1.html (main page)
+  style.css
+  script.js
+  data.json
+  logo.png
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal in this folder, run  python -m http.server 8000  and open
+http://localhost:8000 in the browser. Press F12 and open the Network tab, then
+reload the page and click the button.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+Page titled 'Client-Server Demo' with a logo and a button; the Network tab
+lists the document, style.css, logo.png, script.js and data.json, all with
+status 200.

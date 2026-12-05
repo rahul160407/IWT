@@ -1,0 +1,39 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 3
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Build a department webpage using semantic HTML5 elements such as <header>,
+<nav>, <section>, <article>, <aside>, and <footer>.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A department webpage for the Department of CSE built only with semantic HTML5
+elements, so every part of the page describes its own meaning.
+
+Concepts / elements used:
+  - <header> - page heading and department name
+  - <nav> - navigation menu (About, Programs, News, Contact)
+  - <section> and <article> - 'About the Department' and the news/updates
+  - <aside> - Quick Links box (Time Table, Syllabus, Notices)
+  - <footer> - copyright line
+  - Basic CSS (flexbox) for the two-column layout
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_3.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Double-click Practical_3.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A red header with a navigation bar, a main content area with an article, a
+Quick Links sidebar and a footer.

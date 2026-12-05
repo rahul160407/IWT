@@ -1,0 +1,54 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 20
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+A college website has been developed using HTML5 and CSS3, but some elements
+are incorrectly aligned, links are not working, and the webpage contains HTML
+and CSS errors. Identify and correct the errors using Browser Developer Tools
+and validate the corrected HTML and CSS code.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A college website containing intentional HTML and CSS errors was debugged
+using the browser Developer Tools (Elements, Console and Network panels) and
+then corrected. The original code is kept in before.html and the corrected
+code in the main file.
+
+Concepts / elements used:
+  - FIX 1: <!DOCTYPE html> added
+  - FIX 2: <meta charset> and <title> added
+  - FIX 3: invalid CSS properties 'backgrond' and 'colour' corrected to
+    'background' and 'color'
+  - FIX 4: floats replaced by flexbox so that the layout is aligned
+  - FIX 5: missing colon in 'padding: 20px' added
+  - FIX 6: wrong closing tag </h2> changed to </h1>
+  - FIX 7 and 8: broken links about.htm and contct.html corrected to
+    about.html and contact.html
+  - FIX 9: image path image/ changed to images/ and alt text added
+  - FIX 10: missing closing </div> added
+  - Validation of the corrected code with the W3C HTML and CSS validators
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_20.html (corrected code)
+  before.html (original code with errors)
+  about.html
+  contact.html
+  images/campus.jpg
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open before.html and Practical_20.html and compare them; press F12 to inspect
+the errors.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+before.html shows a broken layout, dead links and a missing image;
+Practical_20.html shows the corrected page.

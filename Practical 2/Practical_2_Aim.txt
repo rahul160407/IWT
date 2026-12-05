@@ -1,0 +1,43 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 2
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5
+document structure, headings, paragraphs, text formatting, comments, and
+hyperlinks.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A personal profile page for Rahul Kakwani that shows the basic structure of an
+HTML5 document and the common text-level elements.
+
+Concepts / elements used:
+  - HTML5 structure: <!DOCTYPE html>, <html>, <head>, <meta charset>, <title>,
+    <body>
+  - Headings h1 to h4 and paragraphs
+  - Text formatting: <b>, <strong>, <i>, <em>, <u>, <mark>, <small>, <sub>,
+    <sup>
+  - Line break <br>, horizontal rule <hr>
+  - HTML comments
+  - Hyperlinks: external link (Chitkara University), mailto link and an in-
+    page link (Back to top)
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_2.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Double-click Practical_2.html (or use VS Code Live Server).
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A profile page with name, short introduction, education, skills and a list of
+useful links.

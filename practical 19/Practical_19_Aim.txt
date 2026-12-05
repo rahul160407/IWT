@@ -1,0 +1,38 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 19
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Build a student portal interface using Bootstrap Navbar, responsive
+navigation, forms, buttons, cards, and grid components.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A student portal interface built with Bootstrap components.
+
+Concepts / elements used:
+  - Responsive navbar with toggler button (collapses on small screens)
+  - Cards for courses, form with form-control inputs, buttons (btn btn-primary
+    / btn-outline-primary / btn-success)
+  - Grid system to place the cards and the login form
+  - Bootstrap CSS and JS bundle from the CDN (internet needed)
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_19.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Connect to the internet and open Practical_19.html; reduce the width to see
+the menu icon.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A 'Student Portal' with a navbar, two course cards and a login form; on mobile
+the menu collapses behind a toggle button.

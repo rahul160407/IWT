@@ -1,0 +1,40 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 6
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+A college wants to collect student information through an online registration
+portal. Create an HTML5 form using text fields, password fields, radio
+buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+An online student registration form for the college portal, built with the
+common HTML5 form controls.
+
+Concepts / elements used:
+  - Text field (full name) and password field
+  - Radio buttons (gender) and checkboxes (hobbies)
+  - Drop-down list <select> with <option> (course)
+  - Text area (address)
+  - Buttons: Register (submit), Clear (reset) and Cancel (button)
+  - <label> linked to every control
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_6.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Double-click Practical_6.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A 'Student Registration Form' with all the controls above and the three
+buttons at the bottom.

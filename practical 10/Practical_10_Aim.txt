@@ -1,0 +1,44 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 10
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Improve the college/student webpage by implementing semantic HTML elements,
+meaningful labels, alternative text for images, accessible form controls,
+keyboard-friendly navigation, and appropriate accessibility features to make
+the webpage usable by a wider range of users.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+The student portal improved so that it can be used by a wider range of people
+(keyboard users and screen-reader users).
+
+Concepts / elements used:
+  - Semantic elements: <header>, <nav>, <main>, <figure>/<figcaption>
+  - 'Skip to main content' link for keyboard users
+  - Meaningful <label> for every form control
+  - Alternative text (alt) for the campus image
+  - ARIA attributes: aria-label, aria-labelledby, aria-required, aria-live
+  - Visible :focus outline and keyboard-friendly navigation using Tab
+  - Readable font sizes using rem/em units
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_10.html
+  campus.jpg
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_10.html and press the Tab key to move through the page; the
+skip link appears at the top.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+An 'Accessible Student Portal' page showing the skip link on focus, an image
+with caption and an accessible contact form.

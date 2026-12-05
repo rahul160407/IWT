@@ -1,0 +1,39 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 8
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Prepare an online college course webpage using suitable meta tags, favicon,
+page title, semantic elements, headings, and basic SEO practices.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+An online course webpage prepared with search-engine friendly (SEO) practices.
+
+Concepts / elements used:
+  - Page <title> and a favicon: <link rel="icon" href="favicon.ico">
+  - Meta tags: charset, viewport, description, keywords, author, robots and
+    Open Graph (og:title)
+  - Semantic elements: <header>, <main>, <article>
+  - One <h1> and properly ordered <h2> headings
+  - Meaningful, descriptive text for the course
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_8.html
+  favicon.ico
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_8.html; the title and the favicon appear on the browser tab.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A course page ('Introduction to Web Technologies') with a header and two
+content blocks; the tab shows the title and favicon.

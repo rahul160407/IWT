@@ -1,0 +1,42 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 22
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Deploy a tested and optimized static website on GitHub Pages. Create and
+configure the repository, upload the required website files.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+The tested and optimized website of Practical 21 was published on GitHub
+Pages. The commands and steps used are written in the program file
+(commands.txt).
+
+Concepts / elements used:
+  - Create a new public repository on GitHub (techfest-2026)
+  - git init, git add ., git commit -m "...", git branch -M main, git remote
+    add origin <repository URL>, git push -u origin main
+  - Enable GitHub Pages: Settings > Pages > Deploy from a branch > main
+    /(root) > Save
+  - The site is available after 1-2 minutes at https://<your-github-
+    username>.github.io/techfest-2026/
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  commands.txt (steps and Git commands)
+  The website files: index.html, css/, js/, img/
+
+HOW TO RUN
+--------------------------------------------------------------------
+Follow the steps in commands.txt and replace the username with your own GitHub
+username.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+The website opened from its github.io address in the browser.

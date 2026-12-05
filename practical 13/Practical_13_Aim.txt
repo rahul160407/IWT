@@ -1,0 +1,39 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 13
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Design a product/service card layout using margins, padding, borders,
+backgrounds, width, height, and the CSS box-sizing property.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A product card layout (Wireless Headphones, Smart Watch, Laptop Backpack) that
+demonstrates the CSS box model.
+
+Concepts / elements used:
+  - margin, padding and border (with border-radius)
+  - background colour/gradient
+  - width and height of the cards
+  - box-sizing: border-box so that padding and border stay inside the given
+    width
+  - Buy Now button inside every card
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_13.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_13.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+Three bordered product cards side by side with image area, name, description,
+price and a Buy Now button.

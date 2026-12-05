@@ -1,0 +1,41 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 24
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Develop and deploy a complete responsive website integrating HTML5, CSS3,
+Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+Mini project: CSE Student Hub - a complete responsive website that combines
+HTML5, CSS3, Bootstrap, testing, optimization and deployment.
+
+Concepts / elements used:
+  - HTML5: semantic header, nav, section and footer
+  - Bootstrap 5: responsive navbar with toggler, grid and cards, buttons and
+    alert (from the CDN)
+  - Custom CSS: gradient hero section and hover transition on feature cards
+  - Contact form with required fields and type="email"; JavaScript shows a
+    success message
+  - Responsive: tested on desktop and mobile widths
+  - Deployment: published on GitHub Pages (see Practical 22)
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_24.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Connect to the internet and open Practical_24.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A 'Learn. Build. Deploy.' landing page with a navbar, three feature cards, a
+contact form and a footer.

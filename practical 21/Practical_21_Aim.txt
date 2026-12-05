@@ -1,0 +1,49 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 21
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+A responsive college event webpage contains multiple images, CSS files, and
+media resources. Test the webpage on different browsers and screen sizes,
+identify compatibility issues, and optimize its images, CSS, and media
+resources to improve loading performance.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A responsive college event page (Tech Fest 2026) tested on different screen
+sizes and optimized to load faster.
+
+Concepts / elements used:
+  - Testing: Chrome, Edge and Firefox with the Device Toolbar at 1366 px, 768
+    px and 375 px
+  - Images converted from PNG to WebP, with <picture> and srcset (JPEG
+    fallback) for responsive images
+  - width and height attributes on images to avoid layout shift;
+    loading="lazy" for gallery images
+  - Hero image preloaded (<link rel="preload">)
+  - CSS and JavaScript minified (styles.min.css, main.min.js); script loaded
+    with defer
+  - File sizes before -> after: hero.png 3857.4 KB -> 12.5 KB; g1.png 1149.9
+    KB -> 2.2 KB; g2.png 1064.2 KB -> 1.4 KB; g3.png 1109.2 KB -> 1.9 KB
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_21.html
+  css/styles.css, css/styles.min.css
+  js/main.js, js/main.min.js
+  img/ (WebP and JPG images)
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_21.html (keep the css, js and img folders next to it) and test
+with Developer Tools > Device Toolbar.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+The same page displayed correctly on desktop, tablet and mobile widths.

@@ -1,0 +1,39 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 15
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+A news portal needs to work across mobile phones, tablets, and desktops.
+Create a responsive webpage using viewport units, relative units, breakpoints,
+and media queries.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A news portal (Daily News Portal) that adapts itself to mobile phones, tablets
+and desktops.
+
+Concepts / elements used:
+  - Viewport meta tag: width=device-width, initial-scale=1.0
+  - Relative units: rem, em, % and vw
+  - CSS Grid layout
+  - Media queries / breakpoints: 1 column on phones, 2 columns from 600px
+    (tablet), 3 columns from 992px (desktop), smaller heading below 400px
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_15.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_15.html and resize the browser window (or use Device Toolbar in
+Developer Tools, Ctrl+Shift+M).
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+The same page shown as 3 columns on desktop, 2 on tablet and 1 on mobile.

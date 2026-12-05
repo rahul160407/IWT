@@ -1,0 +1,42 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 11
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Create a webpage and style it using inline, internal, and external CSS,
+demonstrating selectors, colors, units, typography, and basic text styling.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A webpage styled with the three ways of applying CSS and demonstrating basic
+selectors, colours, units and typography.
+
+Concepts / elements used:
+  - Inline CSS - style attribute on an element
+  - Internal CSS - <style> block in the <head>
+  - External CSS - style.css linked with <link rel="stylesheet">
+  - Selectors: element, class and id
+  - Colours: name, hex, rgb() and hsl()
+  - Units: px, em, rem, % and vw
+  - Typography: font-family, font-size, font-weight, letter-spacing, text-
+    align, text-decoration, text-shadow
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_11.html
+  style.css
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_11.html (style.css must be in the same folder and linked
+correctly).
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A 'CSS Demonstration' page where each paragraph shows a different CSS type.

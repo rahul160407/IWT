@@ -1,0 +1,43 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 7
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Enhance the student registration form by implementing HTML5 validation using
+required, pattern, min, max, minlength, maxlength, email, and other
+appropriate attributes.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+The registration form of Practical 6 improved with built-in HTML5 validation,
+so wrong data is rejected by the browser before submitting.
+
+Concepts / elements used:
+  - required - name, email, mobile, roll number, age, date of birth, password
+  - minlength / maxlength - name 3 to 30 characters, password at least 8
+    characters
+  - pattern - mobile number (10 digits starting with 6-9) and roll number (10
+    digits)
+  - type="email" for the e-mail field
+  - min / max - age between 17 and 30; date of birth range
+  - CSS :valid and :invalid to show green / red borders
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_7.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_7.html, enter wrong values and press Submit to see the
+validation messages.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+Fields with wrong data are outlined in red and the browser shows messages such
+as 'Please match the requested format'.

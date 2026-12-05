@@ -1,0 +1,36 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 18
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A page layout built with the Bootstrap 5 grid system and utility classes.
+
+Concepts / elements used:
+  - Bootstrap 5 CSS linked from the CDN (internet connection needed)
+  - Grid: container, row, col-12, col-md-*, col-lg-* - responsive columns
+  - Sidebar (col-md-3) and main content (col-md-9)
+  - Utility classes: bg-*, text-*, p-*, m-*, border, rounded, shadow-sm, fw-
+    bold, d-flex, badge
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_18.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Connect to the internet and open Practical_18.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A dark header, a three-column row, a sidebar with main content and a footer;
+columns stack on small screens.

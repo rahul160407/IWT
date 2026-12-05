@@ -1,0 +1,43 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 5
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Create a college event webpage incorporating images, audio, and video using
+appropriate HTML5 elements and attributes.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A college event page (Tech Fest 2026) that uses the HTML5 multimedia elements.
+
+Concepts / elements used:
+  - <img> inside <figure> with <figcaption> and alt text - event poster
+  - <audio controls> with two <source> elements (mp3 and ogg) - theme song
+  - <video controls poster> with two <source> elements (mp4 and webm) - event
+    highlights
+  - Attributes used: src, alt, controls, poster, type, width
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_5.html
+  poster.jpg
+  theme.mp3
+  theme.ogg
+  highlights.mp4
+  highlights.webm
+
+HOW TO RUN
+--------------------------------------------------------------------
+Keep the media files in the same folder as the HTML file (names must match the
+src values) and open the page in a browser.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A page with the event poster, an audio player and a video player with a poster
+frame.

@@ -1,0 +1,37 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 4
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Develop a course information webpage using ordered and unordered lists, nested
+lists, tables, hyperlinks, and navigation links.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A course information page for Introduction to Web Technologies (26CSE0106).
+
+Concepts / elements used:
+  - Ordered list <ol> - course outcomes
+  - Unordered list <ul> with nested lists - topics covered (HTML5, CSS3,
+    Bootstrap ...)
+  - Table with <table>, <tr>, <th>, <td> - weekly plan
+  - Hyperlinks and navigation links (<nav> with in-page anchors)
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_4.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Double-click Practical_4.html.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A page with a navigation bar, a numbered outcomes list, a nested bullet list
+and a bordered weekly-plan table.

@@ -1,0 +1,49 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 23
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Perform maintenance of the deployed website by updating webpage content,
+checking and correcting broken links, validating HTML and CSS, and verifying
+accessibility and responsive behavior across different screen sizes.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+Maintenance of the deployed website: content was updated, broken links were
+found with a small Python link-checker and corrected, and the changes were
+pushed to GitHub.
+
+Concepts / elements used:
+  - Content update: 'Tech Fest 2025 ... open till 10 March 2025' changed to
+    'Tech Fest 2026 ... registrations are now open'
+  - Broken links corrected: events.htm -> events.html, contct.html ->
+    contact.html, images/logo.png -> logo.png
+  - linkcheck.py checks every local link and image in the HTML files: before =
+    4 broken links, after = 0 broken links
+  - Validation of HTML and CSS (W3C validator), accessibility check (alt text,
+    labels, headings, contrast) and responsive test at 1366 px, 768 px and 375
+    px
+  - Publishing the changes: git add . , git commit -m "Maintenance: update
+    content and fix broken links", git push origin main
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  changes.txt (maintenance log and Git commands)
+  linkcheck.py (Python link checker)
+  The website files (index.html, events.html, contact.html, style.css, logo.png)
+
+HOW TO RUN
+--------------------------------------------------------------------
+Run  python linkcheck.py <site-folder>  in a terminal.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+Terminal output 'Checked N local links ... 4 broken link(s) found' before the
+fixes and '0 broken link(s) found' after the fixes; the updated site on tablet
+and mobile screens.

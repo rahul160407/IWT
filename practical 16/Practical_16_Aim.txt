@@ -1,0 +1,40 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 16
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-
+elements ::before and ::after to insert decorative or functional content
+without modifying HTML.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A webpage that uses CSS pseudo-classes and pseudo-elements.
+
+Concepts / elements used:
+  - Pseudo-classes: :hover, :focus, :first-child, :last-child, :nth-
+    child(even), :not(:last-child)
+  - Pseudo-elements: ::before and ::after to add content without changing the
+    HTML (brackets around the heading, 'NEW' label, red * for required fields)
+  - ::first-letter (drop cap), ::first-line and ::selection
+  - content property of CSS
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_16.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_16.html; hover over links and the button and click in the input
+box.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+A 'CSS Pseudo-elements Demo' page with decorated heading, styled list items,
+highlighted input and hover effects.

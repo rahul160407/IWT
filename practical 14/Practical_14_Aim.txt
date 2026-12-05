@@ -1,0 +1,38 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
+====================================================================
+Practical No. : 14
+Student       : Rahul Kakwani
+Roll No.      : 2610990058
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Abhishek Khanna
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Develop a responsive food menu or product catalogue using CSS Flexbox for
+alignment, spacing, direction, wrapping, and sizing.
+
+DESCRIPTION / RELEVANT DETAILS
+--------------------------------------------------------------------
+A responsive food menu (Campus Cafe Menu) laid out with CSS Flexbox.
+
+Concepts / elements used:
+  - display: flex on the container
+  - flex-direction, flex-wrap: wrap
+  - justify-content and align-items for alignment
+  - gap for spacing
+  - flex (grow / shrink / basis) for the size of each menu card
+  - Price shown with <span>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_14.html
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open Practical_14.html and resize the window to see the cards wrap.
+
+EXPECTED OUTPUT
+--------------------------------------------------------------------
+Menu cards in a flexible grid of rows (Veg Burger, Margherita Pizza, Pasta
+Alfredo, Paneer Wrap, Cold Coffee, Brownie).
